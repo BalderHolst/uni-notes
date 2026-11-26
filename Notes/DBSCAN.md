@@ -17,7 +17,7 @@ Three types of point
 - **Noise Points** - Not withing a neighbourhood
 
 #### Deterministic!
-DBSCAN is not dependent on its initialization like [[K-means Algorithm|K-means]] and [[Gaussian Mixture Models]].
+DBSCAN is not dependent on its initialization like [[K-means Algorithm|K-means]] and [[Gaussian Mixture Model Clustering]].
 
 ## Procedure
 1. Identify core points

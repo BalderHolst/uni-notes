@@ -2,14 +2,21 @@
 created: 2026-11-19
 tags:
   - machine-learning
+slides:
+  - "[[Lecture Material/Semester 7/statistics/Clustering algorithms.pdf#page=3]]"
 ---
+# Gaussian Mixture Model Clustering
 
-# Gaussian Mixture Models
-A "better" [[K-means Algorithm]] that uses [[Notes/Multivariate Normal Distribution (MVN)||MVN]]s to classify data. This means that it is more robost to clusters of different sizes and "squished" clusters.
+A "better" [[K-means Algorithm]] that uses [[Notes/Multivariate Normal Distribution (MVN)|MVN]]s to classify data. This means that it is more robost to clusters of different sizes and "squished" clusters.
+
+*Not a combination of random variables*, but a linear combination of PDFs.
 
 $$
 p(x) = \sum_{k=1}^{K} \pi_{k}\ \mathcal{N}(x | \mu_{k}, \Sigma_{k})
 $$
+$\mathcal{N}(x|\mu_{k}, \Sigma_{k})$: PDF $k$ at point $x$.
+$K$: Number of clusters
+
 Respontibilities (belonging)
 $$
 r_{ik} =
