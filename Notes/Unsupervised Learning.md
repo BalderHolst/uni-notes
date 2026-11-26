@@ -7,5 +7,8 @@ tags:
 # Unsupervised Learning
 
 - [[K-means Algorithm]]
+- [[K-means++ Algorithm]]
+- [[Gaussian Mixture Model Clustering]]
+- [[DBSCAN]]
 
 
