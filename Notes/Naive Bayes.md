@@ -11,7 +11,11 @@ Two naive assumptions about the data:
 
 Even though these assumptions are usually not true, this is still often useful.
 
-Can up updated while the classifier runs!
+Can be updated while the classifier runs!
+
+Good when we have many features, and not a lot of data.
+
+Very fast!!
 
 ##### Conditionally Independent
 $$

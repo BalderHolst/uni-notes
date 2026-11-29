@@ -20,6 +20,7 @@ Know target. Data is labeled with "correct" labels to determine error so it is p
 - [[Kernel Perceptron]]
 - SVN
 - [[Gausian Process]]
+- [[Naive Bayes]]
 
 
 

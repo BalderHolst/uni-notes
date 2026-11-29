@@ -17,6 +17,7 @@ We have an assumption of the model with defines what parameters are tuned by the
 - [[Linear Regression]]
 - *Polynomial* [[Kernel Perceptron]]
 - *Polynomial* [[Best Seperation (SVM)]]
+- [[Naive Bayes]]
 
 ### Non-parametric Models
 We only decide hyperparameters.
