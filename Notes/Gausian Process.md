@@ -6,7 +6,7 @@ slides:
 ---
 
 # Gausian Process
-We constain an infinite set of possible model funcitino to a set 
+We constain an infinite set of possible model funcitins to a set 
 of training point, keeping track of the variance as well as the predicted output (mean).
 ### Prior
 All the infromation you are starting with. This could be assumptions could be about the mean $\mu$ and standard deviation $\sigma_{f}^{2}$ of the model functions. **The prior is the set of all function that fit the assumptions**.
