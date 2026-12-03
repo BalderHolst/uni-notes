@@ -53,4 +53,5 @@ $m$, $n$ are *uncorrelaated* $\Rightarrow G_{xy} = G_{nn} + G_{mm}$
 
 $G$: [[One sided PSD]]
 
-Noisy output measurements: use $H_{1}$ estimator
+Noisy *output* measurements: use $H_{1}$ estimator
+Noisy *input* measurements: use $H_{2}$ estimator
