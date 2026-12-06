@@ -21,17 +21,17 @@ $$
 $$
 \begin{align}
 
-\frac{\partial f}{\partial x} &\s \to \s
+\frac{\partial f}{\partial x} &\quad \to \quad
 \begin{cases}
 \text{Opfat $x$ som \emph{variabel}} \\
 \text{Opfat $y$ som \textbf{konstant}}
-\end{cases} \s \to \s \text{Differentier i forhold til $x$}
+\end{cases} \quad \to \quad \text{Differentier i forhold til $x$}
 \\ \\
-\frac{\partial f}{\partial y} &\s \to \s
+\frac{\partial f}{\partial y} &\quad \to \quad
 \begin{cases}
 \text{Opfat $x$ som \textbf{konstant}} \\
 \text{Opfat $y$ som   \emph{variabel}}
-\end{cases} \s \to \s \text{Differentier i forhold til $y$}
+\end{cases} \quad \to \quad \text{Differentier i forhold til $y$}
 
 \end{align}
 $$
