@@ -4,7 +4,7 @@ tags:
   - statistical-signal-processing
 ---
 
-# WSS
-
+# Weak Sense Stationary (WSS)
+A random process whose mean and autocovariance do not change over time.
 
 
