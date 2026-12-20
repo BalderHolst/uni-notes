@@ -75,7 +75,7 @@ $$
 \Rightarrow R_{xy}(j) &= \sum_{-M_{1}}^{M_{2}} h(m)R_{xx}(j-m)
 \end{align}
 $$
-We can put this on a matrix form:
+This is a system of linear equations which, we can put this on a matrix form:
 $$
 \underset{(M_{1}+M_{2}+1 \times 1)}{
 \begin{bmatrix}
