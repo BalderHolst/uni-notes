@@ -2,7 +2,7 @@
 created: 2026-09-28
 tags: [statistical-signal-processing]
 ---
-# Weiner Filter
+# Wiener Filter
 See [[Lecture Material/Semester 7/ssp/Lektion 4 slides.pdf|slides]].
 
 Optimal Filter for filtering noise from a desired signal.

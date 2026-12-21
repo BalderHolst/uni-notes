@@ -32,7 +32,7 @@ Usually we use **white noise** as the filter input $x(n)$, as this will "trigger
 ### Calculating Optimal Filter Coefficients
 See [[Lecture Material/Semester 7/ssp/Lektion 11 slides.pdf#page=4|slide]].
 
-Same solution as in the [[Weiner Filter]]:
+Same solution as in the [[Wiener Filter]]:
 $$
 w(n) = R_{xx}^{-1}(n) \cdot r_{dx}(n)
 $$

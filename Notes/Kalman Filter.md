@@ -181,7 +181,7 @@ $P_{k}$: Inaccuracy of model
 ---
 
 ## Similarities with the Weiner Filter
-Under stationary converges to the ideal [[Weiner Filter]], usually the conditions arent stable
+Under stationary converges to the ideal [[Wiener Filter]], usually the conditions arent stable
 
 **Both**
 - Linear Filter

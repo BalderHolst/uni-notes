@@ -22,7 +22,7 @@ $e(n)$: Error signal
 $L$: Number of "tabs" in the FIR filter (could be around 20 - 40)
 
 ### 1) Weiner Hopf
-In RLS we try to estimate the optimal filter weights using [[Weiner Filter|Weiner Hopf]] in a recursive manner. This reduces the time complexity of calculating the otherwise expensive calculation to find the optimal filter cofficients:
+In RLS we try to estimate the optimal filter weights using [[Wiener Filter|Weiner Hopf]] in a recursive manner. This reduces the time complexity of calculating the otherwise expensive calculation to find the optimal filter cofficients:
 $$
 w(n) = R^{-1}_{xx} \cdot r_{dx}(n)
 $$
