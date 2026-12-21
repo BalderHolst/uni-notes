@@ -29,7 +29,7 @@ $X_{N}(f)$: DFT/FFT of $x(n)$.
 
 This is **biased**:
 $$
-\mathbb{E}[P_{x}(f)] = P_{x}(f) * W_\mathrm{bartlett}(f)
+\mathbb{E}[\hat{P}_{x}(f)] = P_{x}(f) * W_\mathrm{bartlett}(f)
 $$
 As $N \to \infty$, the window becomes a [[Dirac Delta Function]], which is the ideal result.
 
