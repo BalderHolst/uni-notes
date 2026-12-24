@@ -40,3 +40,23 @@ $$
 
 ### Observers as a Filter
 An observer can also be used as a filter, as it smooths out the estimated output compared to the measured output. It can therefore sometimes me be a good idea to implement an observer, even though we measure all the system states.
+
+### Observer State Space Representation
+An observer can be represented in state space form.
+
+$$
+\begin{equation}
+\left\{
+\begin{aligned}
+\dot{\hat{\mathbf{x}}} &= \mathbf{A}\hat{\mathbf{x}} + \mathbf{B}u + \mathbf{L}\left( y - \hat{y} \right) \\
+\hat{y} &= \mathbf{C}\hat{\mathbf{x}}
+\end{aligned}
+\right.
+\end{equation}
+\quad\Rightarrow\quad
+\dot{\hat{\mathbf{x}}} =
+\left( \mathbf{A} - \mathbf{L}\mathbf{C} \right) \hat{\mathbf{x}}
++
+\begin{bmatrix} \mathbf{B} & \mathbf{L} \end{bmatrix}
+\begin{bmatrix} u \\ y \end{bmatrix}
+$$
